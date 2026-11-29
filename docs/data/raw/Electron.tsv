@@ -1,5 +1,5 @@
 #Launch_Tag	Launch_JD	Launch_Date	LV_Type	Variant	Fairing	Flight_ID	Flight	Mission	FlightCode	Platform	Launch_Site	Launch_Pad	Ascent_Site	Ascent_Pad	Perigee	Apogee	Apoflag	Inc	Azimuth	Range	RangeFlag	Dest	OrbMass	OrbPay	Agency	LaunchCode	FailCode	Group	Category	LTCite	Cite	Notes
-# Updated 2026 Nov 28 0038:30
+# Updated 2026 Nov 29 0139:39
 2017-F02  	2457898.68 	2017 May 25 0420:00	Electron	-	-	1	It's A Test	-	-	-	MAHIA	LC1A	-	-	  -4000	    224	 	 82.5 	   -	    -	 	-	   0.000 	   0.020 	RLABN	OF  	AD	C	Sat LEO OO	twitter.com	-	Erroneous RSO
 2018-010 	2458139.57 	2018 Jan 21 0143	Electron	-	-	2	Still Testing	Electron 02 Rideshare	Dove/Lemurs	-	MAHIA	LC1A	-	-	    290	    525	 	 82.9 	   -	    -	 	-	   0.000 	   0.022 	RLABN	OS  	-	C	Sat LEO OO	twitter.com	-	-
 2018-088 	2458433.66 	2018 Nov 11 0350	Electron	-	-	3	It's Business Time	Electron 03 Rideshare	CICERO 10/Lemurs	-	MAHIA	LC1A	-	-	    208	    502	 	 85.0 	   -	    -	 	-	   0.000 	   0.125 	RLABN	OS  	-	C	Sat LEO OO	twitter.com	-	-
@@ -100,3 +100,4 @@
 2026-239 	2461336.80 	2026 Oct 23 0711	Electron	-	-	98	We're not Hawking Around	Hawk 16A/B/C	-	-	MAHIA	LC1A	-	-	      -	      -	 	-	   -	    -	 	-	   0.000 	   0.138 	RLABN	OS  	-	C	Sat LEO OO	Wire	-	-
 2026-247 	2461347.20 	2026 Nov  2 1641	Electron	-	-	99	The Sea God Surveys	QPS-SAR-20	-	-	MAHIA	LC1A	-	-	      -	      -	 	-	   -	    -	 	-	   0.000 	   0.120 	RLABN	OS  	-	C	Sat LEO OO	Wire	-	-
 2026-258 	2461358.73 	2026 Nov 14 0530	Electron	-	-	100	The Mountain God Rises	QPS-SAR-19	-	-	MAHIA	LC1A	-	-	      -	      -	 	-	   -	    -	 	-	   0.000 	   0.120 	RLABN	OS  	-	C	Sat LEO OO	Wire	-	-
+2026-268 	2461371.51 	2026 Nov 27 0015	Electron	-	-	101	Night Owls Never Sleep	StriX-13	-	-	MAHIA	LC1B	-	-	      -	      -	 	-	   -	    -	 	-	   0.000 	   0.120 	RLABN	OS  	-	C	Sat LEO OO	Wire	-	-
