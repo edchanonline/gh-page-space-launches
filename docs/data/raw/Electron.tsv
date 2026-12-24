@@ -1,5 +1,5 @@
 #Launch_Tag	Launch_JD	Launch_Date	LV_Type	Variant	Fairing	Flight_ID	Flight	Mission	FlightCode	Platform	Launch_Site	Launch_Pad	Ascent_Site	Ascent_Pad	Perigee	Apogee	Apoflag	Inc	Azimuth	Range	RangeFlag	Dest	OrbMass	OrbPay	Agency	LaunchCode	FailCode	Group	Category	LTCite	Cite	Notes
-# Updated 2026 Dec 22 0009:51
+# Updated 2026 Dec 23 2238:50
 2017-F02  	2457898.68 	2017 May 25 0420:00	Electron	-	-	1	It's A Test	-	-	-	MAHIA	LC1A	-	-	  -4000	    224	 	 82.5 	   -	    -	 	-	   0.000 	   0.020 	RLABN	OF  	AD	C	Sat LEO OO	twitter.com	-	Erroneous RSO
 2018-010 	2458139.57 	2018 Jan 21 0143	Electron	-	-	2	Still Testing	Electron 02 Rideshare	Dove/Lemurs	-	MAHIA	LC1A	-	-	    290	    525	 	 82.9 	   -	    -	 	-	   0.000 	   0.022 	RLABN	OS  	-	C	Sat LEO OO	twitter.com	-	-
 2018-088 	2458433.66 	2018 Nov 11 0350	Electron	-	-	3	It's Business Time	Electron 03 Rideshare	CICERO 10/Lemurs	-	MAHIA	LC1A	-	-	    208	    502	 	 85.0 	   -	    -	 	-	   0.000 	   0.125 	RLABN	OS  	-	C	Sat LEO OO	twitter.com	-	-
@@ -84,7 +84,7 @@
 2026-M03  	2461099.50 	2026 Feb 28 0000:00	HASTE	2	-	82	That's Not A Knife	Cassowary Vex	DART-AE 001	-	MARS	Pad 0C	-	-	      -	     60	?	-	   -	    -	 	-	   0.000 	   0.000 	RLABU	SS  	-	-	Hypersonic	nasaspaceflight.com	-	-
 2026-043 	2461105.50 	2026 Mar  5 2353	Electron	-	-	83	Insight At Speed Is A...	BlackSky Gen3-4	-	-	MAHIA	LC1A	-	-	    188	    419	 	 42.1 	   -	    -	 	-	   0.000 	   0.138 	RLABN	OS  	-	C	Sat LEO OO	Wire	-	-
 2026-056 	2461120.26 	2026 Mar 20 1810	Electron	-	-	84	Eight Days A Week	StriX-6	-	-	MAHIA	LC1B	-	-	    170	    467	 	 50.2 	   -	    -	 	-	   0.000 	   0.150 	RLABN	OS  	-	C	Sat LEO OO	Wire	-	-
-2026-065 	2461127.88 	2026 Mar 28 0914	Electron	-	-	85	Daughter of the Stars	Celeste	-	-	MAHIA	LC1A	-	-	    207	    497	 	 97.4 	   -	    -	 	-	   0.000 	   0.138 	RLABN	OS  	-	C	Sat SSO OO	Wire	-	-
+2026-065 	2461127.88 	2026 Mar 28 0914	Electron	-	-	85	Daughter of the Stars	Celeste	-	-	MAHIA	LC1A	-	-	    207	    497	 	 97.4 	   -	    -	 	-	   0.000 	   0.138 	RLABN	OS  	-	C/OG	Sat SSO OO	Wire	-	-
 2026-S232  	2461152.57 	2026 Apr 22 0136	HASTE	-	-	86	BUBBLES	MACH-TB?	-	-	MARS	Pad 0C	-	-	      -	    300	?	-	   -	  800	?	60W 34N?	   0.000 	   0.000 	RLABU	SS  	-	-	Hypersonic	nasaspaceflight.com	-	-
 2026-088 	2461153.63 	2026 Apr 23 0309	Electron	-	-	87	Kakushin Rising	JAXA ISTD-4	-	-	MAHIA	LC1A	-	-	    192	    553	 	 97.5 	   -	    -	 	-	   0.000 	   0.150 	RLABN	OS  	-	C	Sat SSO OO	Wire	-	-
 2026-112 	2461182.90 	2026 May 22 0933	Electron	-	-	88	Viva La StriX	StriX-7	-	-	MAHIA	LC1B	-	-	    188	    575	 	 44.9 	   -	    -	 	-	   0.000 	   0.150 	RLABN	OS  	-	C	Sat LEO OO	Wire	-	-
@@ -103,3 +103,4 @@
 2026-268 	2461371.51 	2026 Nov 27 0015	Electron	-	-	101	Night Owls Never Sleep	StriX-13	-	-	MAHIA	LC1B	-	-	      -	      -	 	-	   -	    -	 	-	   0.000 	   0.120 	RLABN	OS  	-	C	Sat LEO OO	Wire	-	-
 2026-285 	2461389.02 	2026 Dec 14 1234	Electron	-	-	102	Insight in Shining Armor	BlackSky Gen3-6	-	-	MAHIA	LC1A?	-	-	      -	      -	 	-	   -	    -	 	-	   0.000 	   0.138 	RLABN	OS  	-	C	Sat LEO OO	Wire	-	-
 2026-S274  	2461391.36 	2026 Dec 16 2039	HASTE	-	-	103	BLIZZARD	RSLP	Anduril 1?	-	MARS	Pad 0C	-	-	      -	    500	?	-	   -	 4800	?	41W 8N?	   0.000 	   0.000 	RLABU	SS  	-	-	Hypersonic	nasaspaceflight.com	-	-
+2026-293 	2461397.72 	2026 Dec 23 0516	Electron	-	-	104	LOX'd and Loaded	LOXSAT	-	-	MAHIA	LC1B	-	-	      -	      -	 	-	   -	    -	 	-	   0.000 	   0.120 	RLABN	OS  	-	C	Sat LEO OO	Wire	-	-
